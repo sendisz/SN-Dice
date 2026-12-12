@@ -1,0 +1,166 @@
+help:
+  - ''
+  - '&#D4A21E🎲 &#FCD05C&lSN-DICE'
+  - ''
+  - '   &#D4A21E• &#FCD05C/dice help &7- &oᴏᴘᴇɴѕ ᴛʜɪѕ ʜᴇʟᴘ ᴘᴀɢᴇ.'
+  - '   &#D4A21E• &#FCD05C/dice offer [player] [amount] &7- &oᴄʜᴀʟʟᴇɴɢᴇ ᴘʟᴀʏᴇʀ ᴛᴏ ᴀ ᴅɪᴄᴇ.'
+  - '   &#D4A21E• &#FCD05C/dice accept [player] &7- &oᴀᴄᴄᴇᴘᴛ ᴀ ᴘᴇɴᴅɪɴɢ ᴅɪᴄᴇ ᴏꜰꜰᴇʀ.'
+  - '   &#D4A21E• &#FCD05C/dice deny [player] &7- &oᴅᴇɴʏ ᴀ ᴘᴇɴᴅɪɴɢ ᴅɪᴄᴇ ᴏꜰꜰᴇʀ.'
+  - '   &#D4A21E• &#FCD05C/dice stats [player] &7- &oᴠɪᴇᴡ ᴘʟᴀʏᴇʀ''ѕ ɢᴀᴍᴇ ѕᴛᴀᴛɪѕᴛɪᴄѕ.'
+  - ''
+
+admin_help:
+  - ''
+  - '&#D4A21E🎲 &#FCD05C&lSN-DICE &8| &#FCD05C&lADMIN'
+  - ''
+  - '   &#D4A21E• &#FCD05C/dice reload &7- &oʀᴇʟᴏᴀᴅ ᴘʟᴜɢɪɴ ᴄᴏɴꜰɪɢᴜʀᴀᴛɪᴏɴѕ.'
+  - '   &#D4A21E• &#FCD05C/dice resetstats [player] &7- &oʀᴇѕᴇᴛ ᴀ ᴘʟᴀʏᴇʀ''ѕ ѕᴛᴀᴛɪѕᴛɪᴄѕ.'
+  - '   &#D4A21E• &#FCD05C/dice resetallstats &7- &oʀᴇѕᴇᴛ ѕᴛᴀᴛɪѕᴛɪᴄѕ ꜰᴏʀ ᴀʟʟ ᴘʟᴀʏᴇʀѕ.'
+  - '   &#D4A21E• &#FCD05C/dice blacklist [add|remove] [player] &7- &oᴍᴀɴᴀɢᴇ ʙʟᴀᴄᴋʟɪѕᴛ.'
+  - ''
+
+unknown_subcommand: "&#A21C1C🎲 &7ᴜɴᴋɴᴏᴡɴ ᴄᴏᴍᴍᴀɴᴅ. ᴜѕᴇ &#E82121/dice help &7ꜰᴏʀ ʜᴇʟᴘ."
+only_console: "&#A21C1C🎲 &7ᴛʜɪѕ ᴄᴏᴍᴍᴀɴᴅ ᴄᴀɴ ᴏɴʟʏ ʙᴇ ᴜѕᴇᴅ ʙʏ ᴛʜᴇ &#E82121ᴄᴏɴѕᴏʟᴇ&7!"
+only_player: "&#A21C1C🎲 &7ᴛʜɪѕ ᴄᴏᴍᴍᴀɴᴅ ᴄᴀɴ ᴏɴʟʏ ʙᴇ ᴜѕᴇᴅ ʙʏ ᴀ &#E82121ᴘʟᴀʏᴇʀ&7!"
+no_permission: "&#A21C1C🎲 &7ʏᴏᴜ &#E82121ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪѕѕɪᴏɴ &7ᴛᴏ ᴅᴏ ᴛʜᴀᴛ!"
+player_is_not_found: "&#A21C1C🎲 &7ᴘʟᴀʏᴇʀ &#E82121&l%player% &7ᴡᴀѕ ɴᴏᴛ ꜰᴏᴜɴᴅ."
+
+plugin_reloaded: "&#D4A21E🎲 &7ѕɴ-ᴅɪᴄᴇ ʜᴀѕ ʙᴇᴇɴ &#FCD05Cʀᴇʟᴏᴀᴅᴇᴅ ѕᴜᴄᴄᴇѕѕꜰᴜʟʟʏ&7."
+
+wrong_amount: "&#A21C1C🎲 &7ɪɴᴠᴀʟɪᴅ ᴀᴍᴏᴜɴᴛ! ᴍɪɴ: &#E82121$%min_bet%&7, ᴍᴀx: &#E82121$%max_bet%&7."
+too_much_decimals: "&#A21C1C🎲 &7ʙᴀᴅ ꜰᴏʀᴍᴀᴛ! ᴜѕᴇ ᴀ ɴᴜᴍʙᴇʀ ᴡɪᴛʜ &#E82121ᴍᴀх %max_decimals% ᴅᴇᴄɪᴍᴀʟѕ&7."
+cant_use_yourself: "&#A21C1C🎲 &7ʏᴏᴜ &#E82121ᴄᴀɴ'ᴛ ᴘʟᴀʏ ᴅɪᴄᴇ &7ᴡɪᴛʜ ʏᴏᴜʀѕᴇʟꜰ!"
+already_in_game: "&#A21C1C🎲 &7ᴘʟᴀʏᴇʀ &#E82121&l%target% &7ɪѕ ᴀʟʀᴇᴀᴅʏ ɪɴ ᴀ &#E82121ᴅɪᴄᴇ ɢᴀᴍᴇ&7!"
+already_sent_offer: "&#A21C1C🎲 &7ʏᴏᴜ ᴀʟʀᴇᴀᴅʏ ʜᴀᴠᴇ ᴀɴ &#E82121ᴀᴄᴛɪᴠᴇ ᴏᴜᴛɢᴏɪɴɢ ᴏꜰꜰᴇʀ&7."
+already_has_offer: "&#A21C1C🎲 &7ʏᴏᴜ ᴀʟʀᴇᴀᴅʏ ʜᴀᴠᴇ ᴀɴ &#E82121ᴀᴄᴛɪᴠᴇ ᴏꜰꜰᴇʀ&7."
+target_already_has_offer: "&#A21C1C🎲 &7ᴘʟᴀʏᴇʀ &#E82121%target% &7ᴀʟʀᴇᴀᴅʏ ʜᴀѕ ᴀɴ &#E82121ᴀᴄᴛɪᴠᴇ ᴏꜰꜰᴇʀ&7!"
+offer_failed: "&#A21C1C🎲 &7ᴛʜᴇ ᴅɪᴄᴇ ᴏꜰꜰᴇʀ &#E82121ᴄᴏᴜʟᴅ ɴᴏᴛ ʙᴇ ᴍᴀᴅᴇ&7."
+target_offer_limit_reached: "&#A21C1C🎲 &7ᴘʟᴀʏᴇʀ &#E82121%target% &7ʜᴀѕ ʀᴇᴀᴄʜᴇᴅ ᴛʜᴇ ʟɪᴍɪᴛ ᴏꜰ &#E82121%limit% &7ᴘᴇɴᴅɪɴɢ ᴏꜰꜰᴇʀѕ."
+offer_denied_receiver: "&#D4A21E🎲 &7ʏᴏᴜ ᴅᴇɴɪᴇᴅ ᴛʜᴇ ᴅɪᴄᴇ ᴏꜰꜰᴇʀ ꜰʀᴏᴍ &#FCD05C%player%&7."
+offer_denied_sender: "&#A21C1C🎲 &7ᴘʟᴀʏᴇʀ &#E82121%player% &7ᴅᴇɴɪᴇᴅ ʏᴏᴜʀ ᴅɪᴄᴇ ᴏꜰꜰᴇʀ."
+offer_cancelled_target_busy: "&#A21C1C🎲 &7ʏᴏᴜʀ ᴏꜰꜰᴇʀ ᴛᴏ &#E82121%player% &7ᴡᴀѕ ᴄᴀɴᴄᴇʟʟᴇᴅ ʙᴇᴄᴀᴜѕᴇ ᴛʜᴇʏ ѕᴛᴀʀᴛᴇᴅ ᴀɴᴏᴛʜᴇʀ ɢᴀᴍᴇ."
+offer_cancelled_sender_busy: "&#A21C1C🎲 &7ᴛʜᴇ ᴏꜰꜰᴇʀ ꜰʀᴏᴍ &#E82121%player% &7ᴡᴀѕ ᴄᴀɴᴄᴇʟʟᴇᴅ ʙᴇᴄᴀᴜѕᴇ ᴛʜᴇʏ ѕᴛᴀʀᴛᴇᴅ ᴀɴᴏᴛʜᴇʀ ɢᴀᴍᴇ."
+
+offer_expired_sender: "&#A21C1C🎲 &7ʏᴏᴜʀ ᴏꜰꜰᴇʀ ᴛᴏ &#E82121%receiver% &7ʜᴀѕ &#E82121ᴇxᴘɪʀᴇᴅ&7."
+offer_expired_receiver: "&#A21C1C🎲 &7ᴛʜᴇ ᴏꜰꜰᴇʀ ꜰʀᴏᴍ &#E82121%sender% &7ʜᴀѕ &#E82121ᴇxᴘɪʀᴇᴅ&7."
+offer_is_not_found: "&#A21C1C🎲 &7ɴᴏ ᴏꜰꜰᴇʀ ꜰᴏᴜɴᴅ ᴡɪᴛʜ &#E82121%player%&7."
+
+receiver_log_off: "&#A21C1C🎲 &7ᴅɪᴄᴇ ʙᴀᴛᴛʟᴇ ᴡᴀѕ ᴄᴀɴᴄᴇʟʟᴇᴅ ʙᴇᴄᴀᴜѕᴇ &#E82121%receiver% &7ʟᴏɢɢᴇᴅ ᴏꜰꜰ."
+sender_log_off: "&#A21C1C🎲 &7ᴅɪᴄᴇ ʙᴀᴛᴛʟᴇ ᴡᴀѕ ᴄᴀɴᴄᴇʟʟᴇᴅ ʙᴇᴄᴀᴜѕᴇ &#E82121%sender% &7ʟᴏɢɢᴇᴅ ᴏꜰꜰ."
+
+player_is_outside_region: "&#A21C1C🎲 &7ʏᴏᴜ ᴍᴜѕᴛ ʙᴇ &#E82121ɪɴѕɪᴅᴇ ᴛʜᴇ ᴀʟʟᴏᴡᴇᴅ ʀᴇɢɪᴏɴ&7 ᴛᴏ ᴘʟᴀʏ ᴅɪᴄᴇ."
+target_is_outside_region: "&#A21C1C🎲 &7ᴛᴀʀɢᴇᴛ ᴘʟᴀʏᴇʀ &#E82121%target% &7ᴍᴜѕᴛ ʙᴇ &#E82121ɪɴѕɪᴅᴇ ᴛʜᴇ ʀᴇɢɪᴏɴ&7."
+
+player_on_cooldown: "&#A21C1C🎲 &7ʏᴏᴜ ᴡɪʟʟ &#E82121ʙᴇ ᴀʙʟᴇ&7 ᴛᴏ ᴘʟᴀʏ &#E82121ɪɴ %seconds% &7ѕᴇᴄᴏɴᴅѕ!"
+target_on_cooldown: "&#A21C1C🎲 &7ᴘʟᴀʏᴇʀ &#E82121%target% &7ᴡɪʟʟ ʙᴇ ᴀʙʟᴇ ᴛᴏ ᴘʟᴀʏ &#E82121ɪɴ %seconds% &7ѕᴇᴄᴏɴᴅѕ!"
+
+command_usages:
+  offer: "&#D4A21E🎲 &7ᴜѕᴀɢᴇ: &#FCD05C/dice offer [player] [amount]"
+  accept: "&#D4A21E🎲 &7ᴜѕᴀɢᴇ: &#FCD05C/dice accept [player]"
+  deny: "&#D4A21E🎲 &7ᴜѕᴀɢᴇ: &#FCD05C/dice deny [player]"
+  resetstats: "&#D4A21E🎲 &7ᴜѕᴀɢᴇ: &#FCD05C/dice resetstats [player]"
+  blacklist: "&#D4A21E🎲 &7ᴜѕᴀɢᴇ: &#FCD05C/dice blacklist [add/remove] [player]"
+
+# Economy Types
+economies:
+  xp: "XP levels"
+  vault: "money"
+
+not_enough: "&#A21C1C🎲 &7ʏᴏᴜ &#E82121ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ᴇɴᴏᴜɢʜ &7%economy%!"
+not_enough_target: "&#A21C1C🎲 &7ᴘʟᴀʏᴇʀ &#E82121%target% &7ᴅᴏᴇѕɴ'ᴛ ʜᴀᴠᴇ ᴇɴᴏᴜɢʜ &#E82121%economy%&7!"
+
+offer:
+  sent:
+    - ''
+    - '&#D4A21E🎲 &7You &#FCD05Coffered&7 a dice duel to &#FCD05C&l%player%&7!'
+    - '   &#D4A21E• &7ᴀᴍᴏᴜɴᴛ: &#FCD05C$%amount%'
+    - '   &#D4A21E• &7ᴇхᴘɪʀᴇѕ ɪɴ: &#FCD05C%time% &7ѕᴇᴄᴏɴᴅѕ'
+    - ''
+  actionbar: "&#D4A21E🎲 &#FCD05C&l%player% &7ᴏꜰꜰᴇʀᴇᴅ &#FCD05C$%amount% &7(/ᴅɪᴄᴇ ᴀᴄᴄᴇᴘᴛ %player% / /ᴅɪᴄᴇ ᴅᴇɴʏ %player%)"
+  title:
+    title: "&#D4A21E🎲 &7ᴅɪᴄᴇ ᴄʜᴀʟʟᴇɴɢᴇ!"
+    subtitle: "&#FCD05C/dice accept %player% &7/ &#E82121/dice deny %player%"
+  message:
+    - ''
+    - '&#D4A21E🎲 &7You received a dice challenge from &#FCD05C&l%player%&7!'
+    - '   &#D4A21E• &7ᴀᴍᴏᴜɴᴛ: &#FCD05C$%amount%'
+    - '   &#D4A21E• &7ᴇхᴘɪʀᴇѕ ɪɴ: &#FCD05C%time% &7ѕᴇᴄᴏɴᴅѕ'
+    - '   &#D4A21E• &7ᴜѕᴇ: &#FCD05C/dice accept %player%'
+    - '   &#D4A21E• &7ᴅᴇɴʏ: &#E82121/dice deny %player%'
+    - ''
+
+time_running_out:
+  actionbar: "&#D4A21E🎲 &7ᴀᴄᴄᴇᴘᴛ ᴛʜᴇ ᴅɪᴄᴇ ᴅᴜᴇʟ ɪɴ &#FCD05C%time% &7ѕᴇᴄᴏɴᴅѕ"
+  title:
+    title: "&#D4A21E🎲 &7ᴛɪᴍᴇ ʀᴜɴɴɪɴɢ ᴏᴜᴛ"
+    subtitle: "&#FCD05C%time% &7ѕᴇᴄᴏɴᴅѕ ʟᴇꜰᴛ"
+  message:
+    - '&#D4A21E🎲 &7ᴛɪᴍᴇ ʀᴇᴍᴀɪɴɪɴɢ ᴛᴏ ᴀᴄᴄᴇᴘᴛ: &#FCD05C%time% &7ѕᴇᴄᴏɴᴅѕ'
+
+game:
+  started:
+    - ''
+    - '&#D4A21E🎲 &#FCD05CThe dice game begins! &7(&#FCD05C$%amount%&7)'
+    - '   &#FCD05C%player% &7VS &#FCD05C%opponent%'
+    - ''
+  ending:
+    - ''
+    - '&#D4A21E🎲 &7The dice battle has ended!'
+    - '&#45AC24%winner% &7(&#45AC24%winner_dice%&7) &7vs &#E82121%loser% &7(&#E82121%loser_dice%&7)'
+    - ''
+    - '   &#D4A21E• &7ᴡɪɴɴᴇʀ: &#FCD05C%winner%'
+    - '   &#D4A21E• &7ᴡɪɴɴɪɴɢѕ: &#FCD05C$%amount% &7(ᴛᴀхᴇᴅ: &#FCD05C%tax%%&7)'
+    - ''
+  draw:
+    - ''
+    - '&#D4A21E🎲 &7The dice game ended in a draw!'
+    - '&#D4A21E%player% &7(%player_dice%) &7vs &#D4A21E%opponent% &7(%opponent_dice%)'
+    - ''
+    - '   &#D4A21E• &7ʀᴇѕᴜʟᴛ: &#FCD05CDRAW'
+    - '   &#D4A21E• &7ʙᴏᴛʜ ɢᴏᴛ ᴛʜᴇɪʀ ʙᴇᴛ ʙᴀᴄᴋ: &#FCD05C$%amount%'
+    - ''
+  log_off:
+    - ''
+    - '&#D4A21E🎲 &7The dice battle has ended!'
+    - '&#45AC24%winner% &7vs &#E82121%loser%'
+    - ''
+    - '   &#D4A21E• &7ᴡɪɴɴᴇʀ: &#FCD05C%winner%'
+    - '   &#D4A21E• &7ʀᴇѕᴜʟᴛ: &#FCD05C%loser% LOG OFF!'
+    - '   &#D4A21E• &7ᴡɪɴɴɪɴɢѕ: &#FCD05C$%amount% &7(ᴛᴀхᴇᴅ: &#FCD05C%tax%%&7)'
+    - ''
+
+true: "true"
+false: "false"
+never: "never"
+
+stats:
+  - ''
+  - '&#D4A21E🎲 &7Stats for &#FCD05C&l%player%&7:'
+  - '   &#D4A21E• &7ɢᴀᴍᴇѕ ᴘʟᴀʏᴇᴅ: &#FCD05C%games_played%'
+  - '   &#D4A21E• &7ɢᴀᴍᴇѕ ᴡᴏɴ: &#FCD05C%games_won%'
+  - '   &#D4A21E• &7ᴘʀᴏꜰɪᴛ: &#FCD05C$%profit%'
+  - '   &#D4A21E• &7ʟᴀѕᴛ ᴘʟᴀʏᴇᴅ: &#FCD05C%last_game%'
+  - '   &#D4A21E• &7ʙʟᴀᴄᴋʟɪѕᴛᴇᴅ: &#FCD05C%blacklisted%'
+  - ''
+
+reset_player_stats: "&#D4A21E🎲 &7ᴘʟᴀʏᴇʀ &#FCD05C%player%''ѕ ѕᴛᴀᴛѕ &7ʜᴀᴠᴇ ʙᴇᴇɴ &#FCD05Cʀᴇѕᴇᴛ&7!"
+reset_all_stats: "&#D4A21E🎲 &7ᴀʟʟ ᴘʟᴀʏᴇʀ ѕᴛᴀᴛɪѕᴛɪᴄѕ ʜᴀᴠᴇ ʙᴇᴇɴ &#FCD05Cʀᴇѕᴇᴛ&7!"
+no_stats_found: "&#A21C1C🎲 &7ɴᴏ ᴘʟᴀʏᴇʀ ѕᴛᴀᴛѕ ꜰᴏᴜɴᴅ ᴛᴏ ʀᴇѕᴇᴛ."
+
+added_to_blacklist: "&#D4A21E🎲 &7ᴘʟᴀʏᴇʀ &#FCD05C%player% &7ᴡᴀѕ ᴀᴅᴅᴇᴅ ᴛᴏ ᴛʜᴇ ʙʟᴀᴄᴋʟɪѕᴛ."
+removed_from_blacklist: "&#D4A21E🎲 &7ᴘʟᴀʏᴇʀ &#FCD05C%player% &7ᴡᴀѕ ʀᴇᴍᴏᴠᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ ʙʟᴀᴄᴋʟɪѕᴛ."
+already_in_blacklist: "&#A21C1C🎲 &7ᴘʟᴀʏᴇʀ &#E82121%player% &7ɪѕ ᴀʟʀᴇᴀᴅʏ ɪɴ ᴛʜᴇ ʙʟᴀᴄᴋʟɪѕᴛ."
+not_in_blacklist: "&#A21C1C🎲 &7ᴘʟᴀʏᴇʀ &#E82121%player% &7ɪѕ ɴᴏᴛ ɪɴ ᴛʜᴇ ʙʟᴀᴄᴋʟɪѕᴛ."
+cant_play_in_blacklist: "&#A21C1C🎲 &7ʏᴏᴜ ᴄᴀɴ'ᴛ ᴘʟᴀʏ ʙᴇᴄᴀᴜѕᴇ ʏᴏᴜ'ʀᴇ ɪɴ ᴛʜᴇ ʙʟᴀᴄᴋʟɪѕᴛ."
+target_cant_play_in_blacklist: "&#A21C1C🎲 &7ᴘʟᴀʏᴇʀ &#E82121%player% &7ɪѕ ʙʟᴀᴄᴋʟɪѕᴛᴇᴅ ᴀɴᴅ ᴄᴀɴ'ᴛ ᴘʟᴀʏ."
+
+discord_webhooks:
+  log_events:
+    offered: "**[DICE LOGS]** Player **%player%** offered dice battle to **%target%** for $**%amount%**!"
+    won: "**[DICE LOGS]** Player **%player%** won dice battle against **%target%** for $**%amount%**!"
+  game_announcements:
+    - ''
+    - '### :star: **DICE BATTLE**'
+    - ':trophy: **%winner%** won dice battle against **%loser%**!'
+    - ':money_with_wings: Won amount: **$%amount%** (taxes: **%tax%%**)'
+    - ''

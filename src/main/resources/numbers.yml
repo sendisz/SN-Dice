@@ -1,0 +1,67 @@
+# Numbers configuration for dice display
+#   > You can use any material to display the numbers visually
+#   > Use custom model data if needed (set to -1 to ignore)
+#   > Slot indexing starts from 0 (top-left = 0, bottom-right = 53)
+
+numbers:
+  1:
+    material: LIGHT_GRAY_WOOL
+    custom_model_data: -1
+    amount: 1
+    glowing: false
+    slots:
+      left_side: "2;10;11;18;20;29;38;46;47;48"
+      right_side: "7;15;16;23;25;34;43;51;52;53"
+
+  2:
+    material: GRAY_WOOL
+    custom_model_data: -1
+    amount: 1
+    glowing: false
+    slots:
+      left_side: "1;2;3;9;12;21;29;37;44;45;46;47"
+      right_side: "6;7;8;14;17;26;34;42;50;51;52;53"
+
+  3:
+    material: ORANGE_WOOL
+    custom_model_data: -1
+    amount: 1
+    glowing: false
+    slots:
+      left_side: "1;2;3;9;12;20;21;29;30;36;39;46;47;48"
+      right_side: "6;7;8;14;17;25;26;34;35;41;44;51;52;53"
+
+  4:
+    material: LIME_WOOL
+    custom_model_data: -1
+    amount: 1
+    glowing: false
+    slots:
+      left_side: "0;3;9;12;18;19;20;21;30;39;48"
+      right_side: "5;8;14;17;23;24;25;26;35;44;53"
+
+  5:
+    material: GREEN_WOOL
+    custom_model_data: -1
+    amount: 1
+    glowing: false
+    slots:
+      left_side: "0;1;2;3;9;18;19;20;21;30;36;39;46;47;48"
+      right_side: "5;6;7;8;14;23;24;25;26;35;41;44;51;52;53"
+
+  6:
+    material: YELLOW_WOOL
+    custom_model_data: -1
+    amount: 1
+    glowing: false
+    slots:
+      left_side: "0;1;2;3;9;12;18;27;28;29;30;36;39;45;46;47;48"
+      right_side: "5;6;7;8;14;17;23;32;33;34;35;41;44;50;51;52;53"
+
+  name:
+    # Available placeholders:
+    #   %amount%   - the bet amount
+    #   %player%   - the player who initiated
+    #   %opposite% - the opposing player
+    opposite: "&#A21C1C♢ &#E82121&l%opposite%"
+    player: "&#D4A21E♦ &#FCD05C&l%player%"

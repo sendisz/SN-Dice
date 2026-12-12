@@ -1,0 +1,136 @@
+####################################################################################
+#                             SN-Dice Plugin Configuration                         #
+#                       For support: https://discord.gg/x5BZrAeW22                 #
+####################################################################################
+
+# Update settings
+update_checker:
+  console: true  # [Recommended] Notify in console on startup if an update is available (e.g., hotfixes)
+  in_game: true  # Notify players with permission "sn-dice.admin" on join if update is available
+
+# Main settings
+options:
+  min_bet: 400.0        # Minimum amount a player can bet
+  max_bet: 50000.0      # Maximum amount a player can bet
+  cooldown: 30          # Cooldown (in seconds) after a dice duel ends before a player can play again
+  tax: 0.1              # Tax rate on winnings. 0.1 = 10% tax. Set to 0.0 to disable
+  time_to_accept: 10    # Time (in seconds) to accept or decline a dice offer
+
+  log_off_auto_lose: true   # If player disconnects when in dice battle - he automatically loses (if true)
+
+  region:
+    enabled: false      # If true, dice games can only be played within the defined region
+    pos1: world;20.0;20.0;20.0  # First corner of region (format: world;x;y;z)
+    pos2: world;25.0;25.0;25.0  # Opposite corner of region
+
+# Cooldown permissions
+# The bypass permission skips cooldown checks completely.
+# If a player has multiple custom permissions, the lowest matching cooldown is used.
+# Changes apply immediately after /dice reload.
+cooldowns:
+  bypass_permission: "sn-dice.cooldown.bypass"
+  custom_permissions:
+    - permission: "sn-dice.cooldown.vip"
+      cooldown: 20
+    - permission: "sn-dice.cooldown.mvp"
+      cooldown: 10
+
+# Pending offer settings
+# 0 allows unlimited incoming offers. A sender can have one outgoing offer at a time.
+offer_settings:
+  max_incoming: 0
+
+# Smart bet input
+# Suffix names and multipliers are fully configurable and reload with /dice reload.
+smart_amounts:
+  enabled: true
+  case_sensitive: false
+  max_decimal_places: 2
+  suffixes:
+    k: 1000
+    m: 1000000
+    b: 1000000000
+
+# Rolling animation settings
+rolling:
+  time: 6              # Time (in seconds) the dice roll animation lasts
+  number_changing: 10  # Frequency of number updates during roll (in ticks, 20 ticks = 1 second)
+  close_gui: 40        # Delay (in ticks) to auto-close GUI after dice game ends
+
+# Economy settings
+# Types:
+# - "VAULT": money-based betting using Vault-supported economy plugin
+# - "XP": players bet using their XP levels
+# - "NONE": for fun (no betting, no economy)
+economy_type: "VAULT"
+
+# Date & Time formatting
+# Used for logs and player stats
+date:
+  timezone: "Europe/Vilnius"        # Choose from: https://code2care.org/pages/java-timezone-list-utc-gmt-offset/
+  format: "uuuu-MM-dd HH:mm"        # Java DateTimeFormatter pattern (e.g., 2025-07-26 20:40)
+
+# Logging settings
+logs:
+  enabled: true             # Enable/disable logging globally
+  delete_logs_after: 7      # Automatically delete logs older than X days
+  log_offers: true          # Log when dice offers are made
+  log_games: true           # Log game outcomes
+
+# Command aliases
+# Add as many aliases as you want. Requires server reload to take effect.
+command_aliases:
+  - 'sn-dice'
+
+# Offer notifications
+# Available types: "ACTIONBAR", "TITLE", "MESSAGE", "NONE"
+offer: "MESSAGE"
+
+# Time running out notifications
+# How the receiving player is warned when offer is about to expire
+# Available types: "ACTIONBAR", "TITLE", "MESSAGE", "NONE"
+time_running_out: "ACTIONBAR"
+
+# Broadcast settings
+# Controls who receives dice duel messages (start, win, draw)
+# Available options:
+#   "ALL" - Everyone sees
+#   "ONLY_TO_BATTLERS" - Only the two players involved
+#   "REGION" - Only players in region (if region is enabled)
+#   "RADIUS_XXX" - Players within radius (e.g. RADIUS_100)
+broadcast:
+  game_start: "ONLY_TO_BATTLERS"
+  game_end: "ONLY_TO_BATTLERS"
+  game_draw: "ONLY_TO_BATTLERS"
+
+# Sounds
+# If you want to disable sound - set to "NONE", for example 'offer: "NONE"'
+sounds:
+  offer: BLOCK_NOTE_BLOCK_PLING
+  rolling_tick: BLOCK_NOTE_BLOCK_HAT
+  draw: ENTITY_VILLAGER_NO
+  lose: ENTITY_ENDERMAN_DEATH
+  win: ENTITY_PLAYER_LEVELUP
+
+# PlaceholderAPI hook (automatically enabled if present)
+# %sn-dice_stats_gamesplayed% - how many games player has played
+# %sn-dice_stats_gameswon% - how many games player has won
+# %sn-dice_stats_profit% - player's profit
+# %sn-dice_stats_blacklisted% - return "true" or "false" depending if player is in the blacklist
+
+# Dice GUI
+# Size is always 54 (6 rows)
+play_gui:
+  title: "&#D4A21E🎲 &#FCD05C&l%player% &7VS &#FCD05C&l%opposite%"
+  filler: BLACK_STAINED_GLASS_PANE  # Filler material, if no needed - use "AIR"
+  middle_line:
+    material: BLACK_STAINED_GLASS
+    slots: "4;13;22;31;40;49"  # Slots where middle line appears
+
+# WebHooks
+# Provide a full Discord webhook URL to enable logging and announcements.
+# Leave the value empty ("") to disable a specific webhook.
+# You can customize the webhook messages inside `lang.yml`.
+discord_webhook:
+  log_events: ""         # Used for logging actions such as wins/losses/offers (ex: staff logs)
+  game_announcements: "" # Used for broadcasting game results to a public channel

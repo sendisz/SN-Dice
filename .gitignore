@@ -1,0 +1,33 @@
+# Maven and IDE output
+/target/
+/out/
+*.class
+*.jar
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+
+# Local servers and generated player data
+/run/
+/server/
+/plugins/
+/logs/
+playerdata/
+*.log
+*.db
+*.sqlite*
+*.zip
+
+# Credentials and machine-specific settings
+.env
+.env.*
+settings.xml
+*.pem
+*.key
+*.p12
+*.jks

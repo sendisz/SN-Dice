@@ -1,0 +1,9 @@
+name: SN-Dice
+version: ${project.version}
+main: me.sendisz.sndice.SNDice
+api-version: 1.19
+authors: [sendisz]
+description: It's a simple and fun plugin
+
+commands:
+  dice:
